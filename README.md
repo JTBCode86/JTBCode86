@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCO_ATUAL-IA_&_MACHINE_LEARNING-7952b3?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOCO_ATUAL-CLOUD_NATIVE,_OBSERVABILIDADE_&_IA-7952b3?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/ESPECIALIDADE-SISTEMAS_DISTRIBUIDOS_&_ARQUITETURA-orange?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 
@@ -38,8 +38,6 @@ Combino profundidade em **desenvolvimento de software** com sólida bagagem em *
 * 🧪 **Cultura de Testes & Observabilidade:** TDD rigoroso, testes de carga sob alta volumetria com **k6** e instrumentação distribuída com **OpenTelemetry**.
 
 🌱 Sou um entusiasta da aprendizagem contínua, sempre explorando novas tecnologias e metodologias para entregar soluções robustas e escaláveis.
-
----
 
 ---
 
@@ -81,6 +79,18 @@ Combino profundidade em **desenvolvimento de software** com sólida bagagem em *
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
   <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
+</p>
+
+**Front-end, Observabilidade & Infraestrutura como Código**
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
