@@ -1,5 +1,7 @@
 # Olá, eu sou o Jean! 👋
 
+**Construo pipelines event-driven em .NET e Java, com testes automatizados, observabilidade e CI, e os executo na AWS (com LocalStack nos projetos de portfólio).**
+
 ### 📊 Painel de Atividade & Performance
 
 <p align="center">
@@ -11,37 +13,40 @@
 </p>
 
 <p align="center">
-  <strong>🐍 Snake Game (Contribuições)</strong><br/>
-  <img src="https://raw.githubusercontent.com/JTBCode86/JTBCode86/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/FOCO_ATUAL-CLOUD_NATIVE,_OBSERVABILIDADE_&_IA-7952b3?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/ESPECIALIDADE-SISTEMAS_DISTRIBUIDOS_&_ARQUITETURA-orange?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=JTBCode86.JTBCode86&countColor=%237952b3&style=flat" alt="Contador de Visitas" />
 </p>
 
 ---
 
 ### 👨‍💻 Sobre mim
 
-Engenheiro de Software com **mais de 15 anos de sólida experiência** no setor de Tecnologia da Informação e pós-graduado pela **FIA Business School**. Atuei em ecossistemas de alta complexidade em setores como **financeiro, químico e farmacêutico**.
+Engenheiro de Software com **mais de 15 anos** no setor de Tecnologia da Informação e pós-graduado pela **FIA Business School**. Atuei em ambientes de alta complexidade nos setores **financeiro, químico e farmacêutico**.
 
-Combino profundidade em **desenvolvimento de software** com sólida bagagem em **administração de bancos de dados relacionais/NoSQL e infraestrutura**. Minha atuação é focada em:
+Combino desenvolvimento de software com experiência em **administração de bancos de dados relacionais/NoSQL e infraestrutura**. Minha atuação é focada em:
 
-* 🏛️ **Arquitetura de Microsserviços & Clean Architecture:** Domínio pleno do ecossistema corporativo **.NET 9 / C#** e **Java 17 / Spring Boot 3**.
+* 🏛️ **Arquitetura de Microsserviços & Clean Architecture:** **.NET 9 / C#** e **Java 17 / Spring Boot 3**, com projetos públicos em ambos (veja a tabela abaixo).
 * ⚡ **Sistemas Distribuídos & Resiliência:** Orquestração de workflows com **Temporal.io (Padrão SAGA)**, mensageria com **Apache Kafka / AWS SQS**, e garantia de consistência com **Transactional Outbox**.
 * ☁️ **Cloud & Data Engineering:** Soluções Serverless na **AWS (Lambda, DynamoDB)** com testes automatizados via **LocalStack**.
-* 🧪 **Cultura de Testes & Observabilidade:** TDD rigoroso, testes de carga sob alta volumetria com **k6** e instrumentação distribuída com **OpenTelemetry**.
+* 🧪 **Testes & Observabilidade:** testes automatizados com CI (no `developer-metrics-pipeline`, 54 testes .NET e cobertura medida a cada build), testes de carga com **k6** e instrumentação distribuída com **OpenTelemetry** (traces no Jaeger, métricas no Prometheus e Grafana).
 
-🌱 Sou um entusiasta da aprendizagem contínua, sempre explorando novas tecnologias e metodologias para entregar soluções robustas e escaláveis.
+🌱 Gosto de aprender fazendo: todos os projetos abaixo são públicos e documentados nos próprios repositórios.
 
 ---
 
 ### 🚀 Projetos em Destaque no Portfólio
+
+#### ⭐ Projeto principal: [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline)
+
+Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores: SQS, DynamoDB e data lake no S3 (LocalStack), idempotência, DLQ com redrive, portal React, Terraform e observabilidade (Prometheus, Grafana, Jaeger). **54 testes .NET + 12 de front-end, cobertura medida no CI** e `main` protegida por PR e CI. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
+
+<p align="center">
+  <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
+    <img src="https://raw.githubusercontent.com/JTBCode86/developer-metrics-pipeline/main/docs/images/flow-demo.gif" alt="Fluxo de um evento pelo pipeline" width="720" />
+  </a>
+</p>
+
+#### Outros projetos
 
 | Projeto | Stack Principal | Foco Arquitetural |
 | :--- | :--- | :--- |
