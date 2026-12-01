@@ -135,7 +135,7 @@ Estou sempre aberto a trocar conhecimentos sobre o mundo tech e novas oportunida
   </a>
 
   <!-- AWS Cloud Quest: Serverless Developer -->
-  <a href="https://www.credly.com/badges/08386f9a-8cb2-4fb9-81b4-91b060db415d/public_url" target="_blank">
+  <a href="https://www.credly.com/badges/244699cc-86b5-4ca3-9603-94f1cb1f8cce/public_url" target="_blank">
     <img src="https://images.credly.com/size/110x110/images/9246c572-2b5e-4b3a-9fae-e87b3c1bf681/blob" height="80" alt="AWS Cloud Quest: Serverless Developer">
   </a>
 
