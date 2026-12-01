@@ -140,7 +140,7 @@ Estou sempre aberto a trocar conhecimentos sobre o mundo tech e novas oportunida
   </a>
 
   <!-- AWS Cloud Quest: Machine Learning -->
-  <a href="https://www.credly.com/badges/08386f9a-8cb2-4fb9-81b4-91b060db415d/public_url" target="_blank">
+  <a href="https://www.credly.com/badges/efc637bd-1a45-4d5e-bac4-d76c0a06068d/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/0bbd6fa0-937a-4933-9581-d25dd860bb33/blob" height="80" alt="AWS Cloud Quest: Machine Learning">
   </a>
 
