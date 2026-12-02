@@ -47,9 +47,11 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
 
 ### 📊 Atividade no GitHub
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JTBCode86&theme=dracula" alt="Contribuições no GitHub ao longo do último ano" width="100%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JTBCode86&theme=dracula" alt="Estatísticas do GitHub: commits, pull requests, issues e estrelas" />
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JTBCode86&theme=github_dark" alt="Contribuições no GitHub ao longo do último ano" width="700" />
+</p>
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JTBCode86&theme=github_dark" alt="Estatísticas do GitHub: commits, pull requests, issues e estrelas" width="340" />
 </p>
 
 *Os cartões são gerados por um serviço externo e podem apresentar atraso ou não incluir toda a atividade privada.*
