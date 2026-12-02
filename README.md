@@ -1,21 +1,8 @@
 # Olá, eu sou o Jean! 👋
 
-**Construo pipelines event-driven em .NET e Java, com testes automatizados, observabilidade e CI, e os executo na AWS (com LocalStack nos projetos de portfólio).**
+**Engenheiro de Software com mais de 15 anos em TI, com foco em sistemas distribuídos, .NET, Java e AWS. Desenvolvo soluções orientadas a eventos com testes e observabilidade.**
 
-### 📊 Painel de Atividade & Performance
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Software_&_Data_Engineer-+15_Anos_Expertise-blueviolet?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JTBCode86&theme=dracula" alt="Detalhes do Perfil" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCO_ATUAL-CLOUD_NATIVE,_OBSERVABILIDADE_&_IA-7952b3?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESPECIALIDADE-SISTEMAS_DISTRIBUIDOS_&_ARQUITETURA-orange?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/jeanbarbosa) · [Projetos em destaque](#-projetos-em-destaque-no-portfólio)
 
 ---
 
@@ -28,7 +15,7 @@ Combino desenvolvimento de software com experiência em **administração de ban
 * 🏛️ **Arquitetura de Microsserviços & Clean Architecture:** **.NET 9 / C#** e **Java 17 / Spring Boot 3**, com projetos públicos em ambos (veja a tabela abaixo).
 * ⚡ **Sistemas Distribuídos & Resiliência:** Orquestração de workflows com **Temporal.io (Padrão SAGA)**, mensageria com **Apache Kafka / AWS SQS**, e garantia de consistência com **Transactional Outbox**.
 * ☁️ **Cloud & Data Engineering:** Soluções Serverless na **AWS (Lambda, DynamoDB)** com testes automatizados via **LocalStack**.
-* 🧪 **Testes & Observabilidade:** testes automatizados com CI (no `developer-metrics-pipeline`, 54 testes .NET e cobertura medida a cada build), testes de carga com **k6** e instrumentação distribuída com **OpenTelemetry** (traces no Jaeger, métricas no Prometheus e Grafana).
+* 🧪 **Testes & Observabilidade:** testes automatizados e cobertura no CI, testes de carga com **k6** e instrumentação distribuída com **OpenTelemetry** (traces no Jaeger, métricas no Prometheus e Grafana).
 
 🌱 Gosto de aprender fazendo: todos os projetos abaixo são públicos e documentados nos próprios repositórios.
 
@@ -38,7 +25,7 @@ Combino desenvolvimento de software com experiência em **administração de ban
 
 #### ⭐ Projeto principal: [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline)
 
-Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores: SQS, DynamoDB e data lake no S3 (LocalStack), idempotência, DLQ com redrive, portal React, Terraform e observabilidade (Prometheus, Grafana, Jaeger). **54 testes .NET + 12 de front-end, cobertura medida no CI** e `main` protegida por PR e CI. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
+Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
 
 <p align="center">
   <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
@@ -50,12 +37,22 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
 
 | Projeto | Stack Principal | Foco Arquitetural |
 | :--- | :--- | :--- |
-| **[meli-core-engine](https://github.com/JTBCode86/meli-core-engine)** | Java 17, Spring Boot, Temporal.io, Kafka, Outbox | Orquestração SAGA, resiliência sob carga Black Friday e k6 |
-| **[developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline)** | .NET 9, C#, AWS (SQS, S3, DynamoDB), LocalStack, Docker, Terraform, React, OpenTelemetry | Pipeline event-driven de métricas de desenvolvedor, com idempotência, DLQ e redrive, data lake no S3, observabilidade (Prometheus, Grafana, Jaeger) e portal web |
-| **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET 9, Python, AWS, LocalStack | Análise de carteiras de FIIs com processamento orientado a eventos, estimativa de proventos e observabilidade |
-| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Docker Compose, LocalStack, Python, Serviços AWS: Lambda, S3, SQS e AWS CLI Local (awslocal) | Ingestão de arquivos orientada a eventos, com processamento assíncrono usando S3, SQS e Lambda |
-| **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET 10, React, TypeScript, SQL Server, Docker | Gerenciamento de tarefas com arquitetura em camadas, autenticação JWT e testes automatizados |
-| **[antifraude-simplificado](https://github.com/JTBCode86/antifraude-simplificado)** | Java 17, Spring Boot, PostgreSQL, RabbitMQ, Kafka, Redis, Docker | Análise didática de transações com microserviços, processamento assíncrono, idempotência e revisão manual |
+| **[meli-core-engine](https://github.com/JTBCode86/meli-core-engine)** | Java, Spring Boot, Temporal, Kafka | SAGA, resiliência e testes de carga com k6 |
+| **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
+| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
+| **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
+| **[antifraude-simplificado](https://github.com/JTBCode86/antifraude-simplificado)** | Java, Spring Boot, RabbitMQ, Kafka, Redis | Análise assíncrona de transações e idempotência |
+
+---
+
+### 📊 Atividade no GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JTBCode86&theme=dracula" alt="Contribuições no GitHub ao longo do último ano" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JTBCode86&theme=dracula" alt="Estatísticas do GitHub: commits, pull requests, issues e estrelas" />
+</p>
+
+*Os cartões são gerados por um serviço externo e podem apresentar atraso ou não incluir toda a atividade privada.*
 
 ---
 
@@ -112,6 +109,8 @@ Estou sempre aberto a trocar conhecimentos sobre o mundo tech e novas oportunida
 ---
 
 ### 🏆 Certificações & Reconhecimentos (Verificados via Credly)
+
+**Certificações e reconhecimentos AWS e Microsoft**
 <p align="left">
   
   <!-- MTA: Database Fundamentals -->
@@ -128,7 +127,10 @@ Estou sempre aberto a trocar conhecimentos sobre o mundo tech e novas oportunida
   <a href="https://www.credly.com/badges/2b4ab25b-cd33-4350-a3fa-16848e118ab0/public_url" target="_blank">
     <img src="https://images.credly.com/size/110x110/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" height="80" alt="AWS Certified Cloud Practitioner">
   </a>
+</p>
 
+**Treinamentos AWS Cloud Quest**
+<p align="left">
   <!-- AWS Cloud Quest: Cloud Practitioner -->
   <a href="https://www.credly.com/badges/b0c294fc-c8af-4271-bc6a-392d06d1437f/public_url" target="_blank">
     <img src="https://images.credly.com/size/110x110/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" height="80" alt="AWS Cloud Quest: Cloud Practitioner">
