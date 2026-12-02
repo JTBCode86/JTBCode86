@@ -97,17 +97,6 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
 
 ---
 
-### 🤝 Vamos nos conectar?
-Estou sempre aberto a trocar conhecimentos sobre o mundo tech e novas oportunidades.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jeanbarbosa" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
-
----
-
 ### 🏆 Certificações & Reconhecimentos (Verificados via Credly)
 
 **Certificações e reconhecimentos AWS e Microsoft**
