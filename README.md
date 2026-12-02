@@ -47,8 +47,10 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
 
 ### 📊 Atividade no GitHub
 
+**Contribuições nos últimos 31 dias**
+
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JTBCode86&theme=github_dark" alt="Contribuições no GitHub ao longo do último ano" width="700" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JTBCode86&amp;theme=github-compact&amp;bg_color=0d1117&amp;color=8b949e&amp;line=58a6ff&amp;point=58a6ff&amp;area=true&amp;area_color=1f6feb&amp;border_color=30363d&amp;radius=8&amp;height=300&amp;days=31&amp;hide_title=true" alt="Gráfico de contribuições no GitHub nos últimos 31 dias" width="700" />
 </p>
 <p align="left">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JTBCode86&theme=github_dark" alt="Estatísticas do GitHub: commits, pull requests, issues e estrelas" width="340" />
