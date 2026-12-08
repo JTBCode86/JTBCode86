@@ -12,7 +12,7 @@ Engenheiro de Software pós-graduado pela **FIA Business School**. Atuei em ambi
 
 Combino desenvolvimento de software com experiência em **administração de bancos de dados relacionais/NoSQL e infraestrutura**. Minha atuação é focada em:
 
-* 🏛️ **Arquitetura de Microsserviços & Clean Architecture:** **.NET 9 / C#** e **Java 17 / Spring Boot 3**, com projetos públicos em ambos (veja a tabela abaixo).
+* 🏛️ **Arquitetura de Microsserviços & Clean Architecture:** **.NET / C#** e **Java / Spring Boot**, com projetos públicos em ambos.
 * ⚡ **Sistemas Distribuídos & Resiliência:** Orquestração de workflows com **Temporal.io (Padrão SAGA)**, mensageria com **Apache Kafka / AWS SQS**, e garantia de consistência com **Transactional Outbox**.
 * ☁️ **Cloud & Data Engineering:** Soluções Serverless na **AWS (Lambda, DynamoDB)** com testes automatizados via **LocalStack**.
 * 🧪 **Testes & Observabilidade:** testes automatizados e cobertura no CI, testes de carga com **k6** e instrumentação distribuída com **OpenTelemetry** (traces no Jaeger, métricas no Prometheus e Grafana).
@@ -23,9 +23,11 @@ Combino desenvolvimento de software com experiência em **administração de ban
 
 ### 🚀 Projetos em Destaque no Portfólio
 
-#### ⭐ Projeto principal: [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline)
+#### ⭐ [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline) — .NET e eventos
 
 Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
+
+O .NET 9 está [fora de suporte](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core); a migração para uma versão suportada ainda precisa ser avaliada.
 
 <p align="center">
   <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
@@ -33,11 +35,24 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
   </a>
 </p>
 
+#### ⭐ [meli-core-engine](https://github.com/JTBCode86/meli-core-engine) — Java e checkout distribuído
+
+Protótipo didático independente criado no contexto do bootcamp **Desenvolva+ Semi Senior** do Mercado Livre. Usa **Java 21**, Spring Boot, Temporal, Kafka e PostgreSQL para demonstrar SAGA, outbox transacional e recuperação de falhas.
+
+Inclui dashboard com gráficos de saúde e métricas, observabilidade com Prometheus e Grafana, testes de carga e CI com cobertura mínima de **95% das linhas medidas**. A [release v1.2.0](https://github.com/JTBCode86/meli-core-engine/releases/tag/v1.2.0) publica o JAR, o relatório de cobertura e a imagem Docker no GHCR; não realiza deploy automático.
+
+<p align="center">
+  <a href="https://github.com/JTBCode86/meli-core-engine">
+    <img src="https://raw.githubusercontent.com/JTBCode86/meli-core-engine/v1.2.0/docs/demo-saude-servicos.gif" alt="Capturas ilustrativas do dashboard de saúde e métricas" width="720" />
+  </a>
+</p>
+
+*O GIF reúne capturas ilustrativas com dados simulados; não demonstra o funcionamento real do backend.*
+
 #### Outros projetos
 
 | Projeto | Stack Principal | Foco Arquitetural |
 | :--- | :--- | :--- |
-| **[meli-core-engine](https://github.com/JTBCode86/meli-core-engine)** | Java, Spring Boot, Temporal, Kafka | SAGA, resiliência e testes de carga com k6 |
 | **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
 | **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
 | **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
@@ -56,13 +71,14 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
 
 ---
 
-### 🛠 Tecnologias & Ecossistema
+<details>
+<summary>🛠 Tecnologias &amp; Ecossistema</summary>
 
 **Linguagens & Frameworks Principais**
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/.NET_9-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 9" />
-  <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
@@ -95,9 +111,12 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
+</details>
+
 ---
 
-### 🏆 Certificações & Reconhecimentos (Verificados via Credly)
+<details>
+<summary>🏆 Certificações &amp; Reconhecimentos (Credly)</summary>
 
 **Certificações e reconhecimentos AWS e Microsoft**
 <p align="left">
@@ -160,5 +179,7 @@ Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métrica
     <img src="https://images.credly.com/images/6bf3f80e-4cba-4b4c-bf45-85aec42233ff/blob" height="80" alt="AWS Cloud Quest: Networking">
   </a>
 </p>
+
+</details>
 
 *“Em busca constante de desenvolvimento e crescimento profissional.”*
