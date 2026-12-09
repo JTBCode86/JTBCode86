@@ -53,10 +53,10 @@ Inclui dashboard com gráficos de saúde e métricas, observabilidade com Promet
 
 | Projeto | Stack Principal | Foco Arquitetural |
 | :--- | :--- | :--- |
-| **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
-| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
-| **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
 | **[antifraude-simplificado](https://github.com/JTBCode86/antifraude-simplificado)** | Java, Spring Boot, RabbitMQ, Kafka, Redis | Análise assíncrona de transações e idempotência |
+| **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
+| **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
+| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
 
 ---
 
