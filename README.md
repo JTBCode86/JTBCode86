@@ -23,18 +23,6 @@ Combino desenvolvimento de software com experiência em **administração de ban
 
 ### 🚀 Projetos em Destaque no Portfólio
 
-#### ⭐ [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline) — .NET e eventos
-
-Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
-
-O .NET 9 está [fora de suporte](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core); a migração para uma versão suportada ainda precisa ser avaliada.
-
-<p align="center">
-  <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
-    <img src="https://raw.githubusercontent.com/JTBCode86/developer-metrics-pipeline/main/docs/images/flow-demo.gif" alt="Fluxo de um evento pelo pipeline" width="720" />
-  </a>
-</p>
-
 #### ⭐ [meli-core-engine](https://github.com/JTBCode86/meli-core-engine) — Java e checkout distribuído
 
 Protótipo didático independente criado no contexto do bootcamp **Desenvolva+ Semi Senior** do Mercado Livre. Usa **Java 21**, Spring Boot, Temporal, Kafka e PostgreSQL para demonstrar SAGA, outbox transacional e recuperação de falhas.
@@ -49,11 +37,32 @@ Inclui dashboard com gráficos de saúde e métricas, observabilidade com Promet
 
 *O GIF reúne capturas ilustrativas com dados simulados; não demonstra o funcionamento real do backend.*
 
+#### ⭐ [antifraude-simplificado](https://github.com/JTBCode86/antifraude-simplificado) — Java e microsserviços orientados a eventos
+
+Projeto didático de análise antifraude assíncrona, com um portal BFF e dois microsserviços em **Java / Spring Boot**. Demonstra processamento com **RabbitMQ** e **Kafka**, idempotência, fila de mensagens não processadas (DLQ), cache **Redis**, revisão manual e observabilidade. Inclui testes automatizados com meta mínima de **95% de cobertura de linhas por módulo**; a regra de análise é fictícia e não deve ser usada em decisões financeiras reais. A [release v0.3.0](https://github.com/JTBCode86/antifraude-simplificado/releases/tag/v0.3.0) aciona a publicação automatizada das imagens Docker no GHCR.
+
+<p align="center">
+  <a href="https://github.com/JTBCode86/antifraude-simplificado">
+    <img src="https://raw.githubusercontent.com/JTBCode86/antifraude-simplificado/main/docs/assets/aprovacao-automatica.gif" alt="Fluxo de aprovação automática de uma transação na aplicação de demonstração" width="720" />
+  </a>
+</p>
+
+#### ⭐ [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline) — .NET e eventos
+
+Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
+
+O .NET 9 está [fora de suporte](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core); a migração para uma versão suportada ainda precisa ser avaliada.
+
+<p align="center">
+  <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
+    <img src="https://raw.githubusercontent.com/JTBCode86/developer-metrics-pipeline/main/docs/images/flow-demo.gif" alt="Fluxo de um evento pelo pipeline" width="720" />
+  </a>
+</p>
+
 #### Outros projetos
 
 | Projeto | Stack Principal | Foco Arquitetural |
 | :--- | :--- | :--- |
-| **[antifraude-simplificado](https://github.com/JTBCode86/antifraude-simplificado)** | Java, Spring Boot, RabbitMQ, Kafka, Redis | Análise assíncrona de transações e idempotência |
 | **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
 | **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
 | **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
