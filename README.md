@@ -49,9 +49,7 @@ Projeto didático de análise antifraude assíncrona, com um portal BFF e dois m
 
 #### ⭐ [developer-metrics-pipeline](https://github.com/JTBCode86/developer-metrics-pipeline) — .NET e eventos
 
-Pipeline event-driven em **.NET 9** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. Release [v1.0.1](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.1).
-
-O .NET 9 está [fora de suporte](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core); a migração para uma versão suportada ainda precisa ser avaliada.
+Pipeline event-driven em **.NET 10 LTS** que recebe, valida, agrega e expõe métricas de desenvolvedores. Usa SQS, DynamoDB e S3 com **LocalStack**, além de idempotência, DLQ com redrive, portal React, Terraform e observabilidade. Inclui testes automatizados, cobertura no CI e teste de integração. A [release v1.0.3](https://github.com/JTBCode86/developer-metrics-pipeline/releases/tag/v1.0.3) publica quatro imagens Docker no GHCR.
 
 <p align="center">
   <a href="https://github.com/JTBCode86/developer-metrics-pipeline">
