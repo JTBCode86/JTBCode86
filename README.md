@@ -63,7 +63,7 @@ Pipeline event-driven em **.NET 10 LTS** que recebe, valida, agrega e expõe mé
 | :--- | :--- | :--- |
 | **[fii-analytics-engine](https://github.com/JTBCode86/fii-analytics-engine)** | React, TypeScript, .NET, Python, LocalStack | Análise de carteiras de FIIs orientada a eventos |
 | **[taskpilot-api](https://github.com/JTBCode86/taskpilot-api)** | .NET, React, TypeScript, SQL Server | Gerenciamento de tarefas, JWT e testes automatizados |
-| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, Docker, LocalStack, S3, SQS, Lambda | Ingestão de arquivos e processamento assíncrono |
+| **[data-lake-localstack-demo](https://github.com/JTBCode86/data-lake-localstack-demo)** | Python, FastAPI, LocalStack, SQLite, DuckDB | Pipeline com S3, SQS e Lambda simulados; Parquet, qualidade de dados e painel analítico |
 
 ---
 
