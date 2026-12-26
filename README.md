@@ -1,6 +1,6 @@
 # Olá, eu sou o Jean! 👋
 
-**Engenheiro de Software com mais de 15 anos em TI, com foco em sistemas distribuídos, .NET, Java e AWS. Desenvolvo soluções orientadas a eventos com testes e observabilidade.**
+**Engenheiro de Software com mais de 15 anos em TI, com foco em sistemas distribuídos, Python, Java, .NET e AWS. Desenvolvo soluções orientadas a eventos com testes e observabilidade.**
 
 [LinkedIn](https://www.linkedin.com/in/jeanbarbosa) · [Projetos em destaque](#-projetos-em-destaque-no-portfólio)
 
@@ -8,7 +8,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Engenheiro de Software pós-graduado pela **FIA Business School**. Atuei em ambientes de alta complexidade nos setores **financeiro, químico e farmacêutico**.
+Engenheiro de Software pós-graduado em **Produtos Financeiros e Gestão de Riscos** pela **FIA Business School**. Atuei em ambientes de alta complexidade nos setores **financeiro, químico e farmacêutico**.
 
 Combino desenvolvimento de software com experiência em **administração de bancos de dados relacionais/NoSQL e infraestrutura**. Minha atuação é focada em:
 
@@ -96,7 +96,7 @@ Pipeline event-driven em **.NET 10 LTS** que recebe, valida, agrega e expõe mé
 **Linguagens & Frameworks Principais**
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET_9-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 9" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
