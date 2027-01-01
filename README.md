@@ -27,11 +27,11 @@ Combino desenvolvimento de software com experiência em **administração de ban
 
 Motor de risco para carteiras com ações, FIIs, renda fixa, crédito privado e opções. Calcula VaR, CVaR, stress, backtesting e custo de liquidez, além do patrimônio com aportes e da renda de FIIs e ações. O cálculo fica em **Python / FastAPI**, as regras e a persistência em **Java 21 / Spring Boot**, e a interface em Streamlit, com PostgreSQL e S3 e SQS simulados no **LocalStack**.
 
-O CI exige cobertura mínima de **95%** no motor, na API e na interface. A [release v1.4.0](https://github.com/JTBCode86/market-risk-engine/releases/tag/v1.4.0) publica três imagens Docker no GHCR. Projeto educacional, desenvolvido com apoio de IA; não é recomendação de investimento.
+O CI exige cobertura mínima de **95%** no motor, na API e na interface. A [release v1.4.1](https://github.com/JTBCode86/market-risk-engine/releases/tag/v1.4.1) publica três imagens Docker no GHCR. Projeto educacional, desenvolvido com apoio de IA; não é recomendação de investimento.
 
 <p align="center">
   <a href="https://github.com/JTBCode86/market-risk-engine">
-    <img src="https://raw.githubusercontent.com/JTBCode86/market-risk-engine/v1.4.0/docs/img/analisar-risco.gif" alt="Análise de risco de uma carteira fictícia: VaR, custo de liquidez, stress, backtesting, patrimônio, renda e limites" width="720" />
+    <img src="https://raw.githubusercontent.com/JTBCode86/market-risk-engine/v1.4.1/docs/img/analisar-risco.gif" alt="Análise de risco de uma carteira fictícia: VaR, custo de liquidez, stress, backtesting, patrimônio, renda e limites" width="720" />
   </a>
 </p>
 
